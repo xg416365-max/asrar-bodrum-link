@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>أسرار بودروم | ما زلت في 17</title>
+  <script>
+    const DESTINATION_URL = "https://xg416365-max.github.io/asrar-bodrum/";
+    const FACEBOOK_PAGE_URL = "https://www.facebook.com/daha17ar";
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 18px;
+      background: #111b19;
+      color: #1c2825;
+      font-family: system-ui, "Segoe UI", Tahoma, sans-serif;
+    }
+    main {
+      width: min(100%, 440px);
+      padding: clamp(20px, 5vw, 28px);
+      border: 1px solid #e7dfca;
+      border-radius: 22px;
+      background: #fbf8f0;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, .24);
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: #8b6b2e;
+      font-size: 12px;
+      font-weight: 750;
+      letter-spacing: .04em;
+    }
+    h1 {
+      margin: 0;
+      color: #172522;
+      font-size: clamp(24px, 7vw, 30px);
+      line-height: 1.25;
+    }
+    .series {
+      margin: 4px 0 10px;
+      color: #52615d;
+      font-size: 17px;
+      font-weight: 650;
+    }
+    .intro {
+      margin: 0 0 18px;
+      color: #46534f;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+    .support-box {
+      margin: 0 0 14px;
+      padding: 14px;
+      border: 1px solid #e5d9bd;
+      border-radius: 15px;
+      background: #f4eedf;
+    }
+    .support-copy {
+      margin: 0 0 12px;
+      color: #384640;
+      font-size: 14px;
+      line-height: 1.85;
+    }
+    .button {
+      display: flex;
+      width: 100%;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      text-align: center;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 750;
+      transition: transform .15s ease, background-color .15s ease;
+    }
+    .button:focus-visible {
+      outline: 3px solid #c59b4e;
+      outline-offset: 3px;
+    }
+    .button:active { transform: translateY(1px); }
+    .follow-button {
+      background: #e8dfca;
+      color: #253631;
+    }
+    .follow-button:hover { background: #dfd2b4; }
+    .optional {
+      padding: 3px 8px;
+      border: 1px solid #c9b98f;
+      border-radius: 999px;
+      color: #66552f;
+      font-size: 11px;
+      font-weight: 650;
+    }
+    .site-button {
+      display: grid;
+      gap: 5px;
+      background: #1b3931;
+      color: #fffdf7;
+    }
+    .site-button:hover { background: #24483e; }
+    .site-address {
+      direction: ltr;
+      unicode-bidi: plaintext;
+      overflow-wrap: anywhere;
+      color: #e3d5ad;
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 11px;
+      font-weight: 500;
+    }
+    @media (max-width: 360px) {
+      body { padding: 12px; }
+      main { padding: 18px; }
+      .support-copy { font-size: 13px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .button { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">من صفحة أسرار بودروم</p>
+    <h1>أسرار بودروم</h1>
+    <p class="series">ما زلت في 17</p>
+    <p class="intro">كل ما نقدّمه عن المسلسل في مكان واحد.</p>
+
+    <section class="support-box" aria-label="دعم صفحتنا">
+      <p class="support-copy">يمكنك متابعة صفحتنا علي فيسبوك لتشجعينا و دعمنا للتطور و الانتشار أكثر و توفير ما يمكننا توفيره من المسلسل من حلقات الي مقاطع و كواليس و مقابلات. نتمني دعمكم فضلا وليس أمرا 🙏🏻😊. كما أنك لست مجبرا يمكنك التخطي فقط هو شيء اختياري منك لدعمنا ❤️👇🏻</p>
+      <a class="button follow-button" id="facebook-link" target="_blank" rel="noopener noreferrer">
+        <span>تابع صفحتنا على فيسبوك</span>
+        <span class="optional">اختياري</span>
+      </a>
+    </section>
+
+    <a class="button site-button" id="site-link">
+      <span>زيارة الموقع</span>
+      <span class="site-address" id="site-address"></span>
+    </a>
+  </main>
+  <script>
+    const siteLink = document.getElementById("site-link");
+    siteLink.href = DESTINATION_URL;
+    document.getElementById("site-address").textContent = DESTINATION_URL;
+    document.getElementById("facebook-link").href = FACEBOOK_PAGE_URL;
+  </script>
+</body>
+</html>
