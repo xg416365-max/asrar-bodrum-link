@@ -4,10 +4,6 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>أسرار بودروم | ما زلت في 17</title>
-  <script>
-    const DESTINATION_URL = "https://xg416365-max.github.io/asrar-bodrum/";
-    const FACEBOOK_PAGE_URL = "https://www.facebook.com/daha17ar";
-  </script>
   <style>
     * { box-sizing: border-box; }
     :root { color-scheme: light; }
@@ -135,22 +131,18 @@
 
     <section class="support-box" aria-label="دعم صفحتنا">
       <p class="support-copy">يمكنك متابعة صفحتنا علي فيسبوك لتشجعينا و دعمنا للتطور و الانتشار أكثر و توفير ما يمكننا توفيره من المسلسل من حلقات الي مقاطع و كواليس و مقابلات. نتمني دعمكم فضلا وليس أمرا 🙏🏻😊. كما أنك لست مجبرا يمكنك التخطي فقط هو شيء اختياري منك لدعمنا ❤️👇🏻</p>
-      <a class="button follow-button" id="facebook-link" target="_blank" rel="noopener noreferrer">
+      <a class="button follow-button" href="https://www.facebook.com/daha17ar" target="_blank" rel="noopener noreferrer">
         <span>تابع صفحتنا على فيسبوك</span>
         <span class="optional">اختياري</span>
       </a>
     </section>
 
-    <a class="button site-button" id="site-link">
+    <!-- Update the visible URL text in this button whenever you change this href. -->
+    <a class="button site-button" href="https://xg416365-max.github.io/asrar-bodrum/">
       <span>زيارة الموقع</span>
-      <span class="site-address" id="site-address"></span>
+      <!-- Update the href above whenever you change this visible URL. -->
+      <span class="site-address">https://xg416365-max.github.io/asrar-bodrum/</span>
     </a>
   </main>
-  <script>
-    const siteLink = document.getElementById("site-link");
-    siteLink.href = DESTINATION_URL;
-    document.getElementById("site-address").textContent = DESTINATION_URL;
-    document.getElementById("facebook-link").href = FACEBOOK_PAGE_URL;
-  </script>
 </body>
 </html>
